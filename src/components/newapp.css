@@ -1,0 +1,262 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.Topbar {
+  width: 100%;
+  background-color: #232f3e;
+  padding: 16px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  left: 0;
+}
+
+.Topbar > img {
+  width: 120px;
+}
+
+.MainContainer {
+  display: flex;
+  margin-top: 0%;
+
+  justify-content: space-around;
+  align-items: center;
+  padding: 4% 8%;
+  box-sizing: border-box;
+}
+
+.ProductPreview {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.ProductPreview img {
+  width: 90%;
+  max-width: 350px;
+  border-radius: 12px;
+}
+
+/* .TimeSection{
+  position: absolute; 
+  top: 80%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+  color: green;
+  font-size: 50px;
+
+} */
+.SelectedColor {
+  border-color: #00796b;
+}
+
+.HeartBeat{
+  position: absolute;
+  top: 80%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 50px;
+}
+
+.ProductData {
+  flex: 1;
+  padding: 0 40px;
+  text-align: left;
+}
+
+.ProductTitle {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.ProductDescription {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+
+.SelectionHeading {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.ColorOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+.ColorImage {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.ColorImage:hover {
+  transform: scale(1.1);
+  border-color: #00796b;
+} 
+
+.FeatureItem{
+  min-width: 80px;
+  background-color: rgb(228, 41, 41);
+  border-radius: 20px;
+  border: 0;
+  word-break: break-all;
+  text-align: center;
+  margin-right: 2cm;
+  cursor: pointer;
+  font-weight: 600;
+  box-sizing: content-box;
+  padding:12px 24px;
+}
+.FeatureItem:hover {
+  transform: scale(1.05);
+  background-color: rgb(108, 35, 35);
+}
+
+.SelectedFeatureItem{
+ 
+  color: white;
+  background-color: rgb(23, 2, 79); 
+  border: none;
+  border-radius: 30px;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  margin-right: 1cm;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+
+}
+
+.SelectedFeatureItem:hover {
+  transform: scale(1.05);
+  background-color: rgb(49, 74, 88);
+}
+
+.BuyNowButton{
+  color: whitesmoke;
+  background-color: rgb(246, 233, 90);
+  font-size: 55px;
+  border-radius: 8px;
+  border: 12px;
+  padding: 12px 24px;
+  margin-top: 1cm;
+}
+.BuyNowButton:hover {
+  transform: scale(1.05);
+  background-color: rgb(12, 19, 52);
+}
+
+.ColorImage {
+ 
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: transform 0.3s, border-color 0.3s;
+  border: 3px solid transparent;
+}
+
+.ColorImage:hover {
+  transform: scale(1.1);
+
+}
+
+.SelectedColor {
+  border: 3px solid #00796b;
+}
+
+/* HEADER */
+/* .Topbar {
+  width: 100%;
+  background-color: #232f3e;
+  padding: 16px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  left: 0;
+}
+
+.Topbar > img {
+  width: 120px;
+}
+
+
+.MainContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 4% 8%;
+  box-sizing: border-box;
+}
+
+.ProductPreview {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.ProductPreview img {
+  width: 90%;
+  max-width: 350px;
+  border-radius: 12px;
+}
+
+
+.ProductData {
+  flex: 1;
+  padding: 0 40px;
+  text-align: left;
+}
+
+.ProductTitle {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.ProductDescription {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+
+.SelectionHeading {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.ColorOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+.ColorImage {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.ColorImage:hover {
+  transform: scale(1.1);
+  border-color: #00796b;
+} */
